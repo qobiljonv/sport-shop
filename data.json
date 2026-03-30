@@ -1,0 +1,17 @@
+{
+  "products": [
+    {
+      "name": "Nike Air Max",
+      "category": "Futbol",
+      "price": 6,
+      "cost": 4,
+      "model": "2024",
+      "color": "Oq",
+      "size": "XL",
+      "stock": 5,
+      "id": "55b782f5-d751-4a3b-bfeb-5fbafe42cc2e",
+      "createdAt": 1774859419681
+    }
+  ],
+  "sales": []
+}
